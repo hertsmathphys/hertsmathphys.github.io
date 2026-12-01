@@ -1099,7 +1099,7 @@ institution = "University of Cardiff"
 date = 2026-11-25T15:00:00
 location = "C408"
 title = "Equivariant higher twisted K-theory of SU(n)"
-abstract = "Loop groups have a rich representation theory encoded in their Verlinde ring, which is determined by their positive energy representations at a fixed level. A surprising connection links these to topology: twisted equivariant K-theory, a refinement of equivariant topological K-theory that allows for local coefficient systems called twists, can be used to recover this ring by deep results of Freed, Hopkins and Teleman. In this talk I will discuss an operator-algebraic model for equivariant non-classical twists over the groups SU(n) induced by exponential functors on the category of vector spaces. These twists are represented by Fell bundles, which can be viewed as operator-algebraic generalisations of bundle gerbes. The C*-algebraic picture allows a full computation of the associated K-groups. I will draw some parallels of our results with the FHT theorem. This is joint work with D. Evans."
+abstract = "Loop groups have a rich representation theory encoded in their Verlinde ring, which is determined by their positive energy representations at a fixed level. A surprising connection links these to topology: twisted equivariant K-theory, a refinement of equivariant topological K-theory that allows for local coefficient systems called twists, can be used to recover this ring by deep results of Freed, Hopkins and Teleman. In this talk I will discuss an operator-algebraic model for equivariant non-classical twists over the groups SU(n) induced by exponential functors on the category of vector spaces. These twists are represented by Fell bundles, which can be viewed as operator-algebraic generalisations of bundle gerbes. The C*-algebraic picture allows a full computation of the associated K-groups. I will draw some parallels of our results with the FHT theorem. This is joint work with D. Evans. <a href='2026-11-25-Pennig.pdf'>(slides)</a>"
 
 [e63a]
 name = "Martin Wolf"
@@ -1200,7 +1200,7 @@ title = "The Analytic Structure of Cosmological Wavefunctions from a Graphical C
 abstract = "For conformally coupled scalars in power-law FRW cosmologies, the wavefunction coefficients — one per Feynman graph — expand in multiple polylogarithms around de Sitter space. We show that the wavefunction of the universe satisfies a graphical coaction, by means of which we can understand its complete analytic structure in terms of the acyclic minors of Feynman graphs, for all particle multiplicities and loop orders. Building on this, we present a closed-form expression for the symbol of the wavefunction coefficients, valid for any graph — both tree and loop level — to all orders in the expansion around de Sitter, as a sum over all flags of acyclic minors of the graph after it has been extended by a vertex at infinity. In the strict de Sitter limit, the chain and one-loop graphs are known at function level in terms of quadrangular polylogarithms, with the symbols compatible with A and B type cluster algebra."
 
 [e75]
-name = "Alejandro Gil Garcia"
+name = "Alejandro Gil-García"
 institution = "Scuola Internazionale Superiore di Studi Avanzati"
 date = 2026-12-11T15:00:00
 location = "B400"
