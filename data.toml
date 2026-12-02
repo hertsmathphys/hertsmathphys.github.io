@@ -1204,5 +1204,5 @@ name = "Alejandro Gil-García"
 institution = "Scuola Internazionale Superiore di Studi Avanzati"
 date = 2026-12-11T15:00:00
 location = "B400"
-title = "TBA"
-abstract = "TBA"
+title = "The square of a constrained parallel complex spinor"
+abstract = "We develop the theory of complex spinorial forms associated with irreducible complex spinors across all dimensions and signatures. This framework enables the study of constrained parallelism conditions for irreducible complex spinors by reformulating them as equivalent differential systems for exterior forms within a prescribed semi-algebraic body of the Kähler-Atiyah bundle. The development of this general framework is inspired by the method of bilinears, which emerged in the supergravity literature as a formalism for classifying and studying supersymmetric solutions. This is joint work with Carlos Shahbazi. The talk is based on <a href='https://arxiv.org/abs/2510.13801'>2510.13801</a> and <a href='https://arxiv.org/abs/2605.22798'>2605.22798</a>."
