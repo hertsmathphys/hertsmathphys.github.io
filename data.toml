@@ -1123,8 +1123,8 @@ name = "Thomas Bartsch"
 institution = "University of Oxford"
 date = 2026-12-09T15:00:00
 location = "C408"
-title = "TBA"
-abstract = "TBA"
+title = "The Classification of 2D C-Symmetric TQFTs"
+abstract = "Given a spherical fusion category C, we define a notion of two-dimensional oriented closed TQFTs that admit C as their category of topological line defects. We provide a full classification of such theories in terms of commutative Frobenius algebras internal to the Drinfeld centre of C that satisfy an additional modular invariance constraint. We illustrate our proposal with examples of both invertible and non-invertible line defects. Based on upcoming work with Yuhan Gai."
 
 [e66]
 name = "José Figueroa-O'Farrill"
@@ -1188,8 +1188,8 @@ name = "Alonso Perez"
 institution = "Max Planck Institute, Leipzig"
 date = 2026-12-08T14:00:00
 location = "F302"
-title = "TBA"
-abstract = "TBA"
+title = "A geometric approach to higher-form symmetries"
+abstract = "Higher-form symmetries generalize ordinary symmetries to topological operators supported on submanifolds of higher codimension. Because they are defined heuristically, through the quantum theory, it is often unclear which higher-form symmetries a given theory has, and how they change under gauging. We propose a higher pre-quantum framework that derives them from the fields themselves: fields are maps into a higher smooth stack, electric symmetries are automorphisms of this target, and magnetic symmetries are dual to its topological charges. The framework recovers the familiar higher-form symmetries of Maxwell and gauge theories, and yields theorems valid for every target. Magnetic U(1)-phase symmetries are necessarily flat and determined by integral homology, and gauging an electric symmetry changes them in a computable way. We illustrate this with pure O(2) and Pin⁻(2) gauge theories: their gauge groups have the same homotopy groups, yet the theories have different magnetic symmetries. The talk begins with a gentle introduction to higher-form symmetries, using Maxwell theory as a guide. Based on arXiv:2509.15301, 2610.03865."
 
 [e74]
 name = "Lecheng Ren"
