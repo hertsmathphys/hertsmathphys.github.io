@@ -1179,12 +1179,12 @@ title = "TBA"
 abstract = "TBA"
 
 [e73]
-name = "Alonso Perez"
+name = "Alonso Perez-Lona"
 institution = "Max Planck Institute, Leipzig"
 date = 2026-12-08T14:00:00
 location = "F302"
 title = "A geometric approach to higher-form symmetries"
-abstract = "Higher-form symmetries generalize ordinary symmetries to topological operators supported on submanifolds of higher codimension. Because they are defined heuristically, through the quantum theory, it is often unclear which higher-form symmetries a given theory has, and how they change under gauging. We propose a higher pre-quantum framework that derives them from the fields themselves: fields are maps into a higher smooth stack, electric symmetries are automorphisms of this target, and magnetic symmetries are dual to its topological charges. The framework recovers the familiar higher-form symmetries of Maxwell and gauge theories, and yields theorems valid for every target. Magnetic U(1)-phase symmetries are necessarily flat and determined by integral homology, and gauging an electric symmetry changes them in a computable way. We illustrate this with pure O(2) and Pin⁻(2) gauge theories: their gauge groups have the same homotopy groups, yet the theories have different magnetic symmetries. The talk begins with a gentle introduction to higher-form symmetries, using Maxwell theory as a guide. Based on arXiv:2509.15301, 2610.03865."
+abstract = "Higher-form symmetries generalize ordinary symmetries to topological operators supported on submanifolds of higher codimension. Because they are defined heuristically, through the quantum theory, it is often unclear which higher-form symmetries a given theory has, and how they change under gauging. We propose a higher pre-quantum framework that derives them from the fields themselves: fields are maps into a higher smooth stack, electric symmetries are automorphisms of this target, and magnetic symmetries are dual to its topological charges. The framework recovers the familiar higher-form symmetries of Maxwell and gauge theories, and yields theorems valid for every target. Magnetic U(1)-phase symmetries are necessarily flat and determined by integral homology, and gauging an electric symmetry changes them in a computable way. We illustrate this with pure O(2) and Pin⁻(2) gauge theories: their gauge groups have the same homotopy groups, yet the theories have different magnetic symmetries. The talk begins with a gentle introduction to higher-form symmetries, using Maxwell theory as a guide. Based on arXiv:2509.15301, 2610.03865. <a href='2026-12-08-Perez-Lona.pdf'>(slides)</a>"
 
 [e74]
 name = "Lecheng Ren"
