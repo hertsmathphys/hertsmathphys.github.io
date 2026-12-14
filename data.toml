@@ -1164,8 +1164,11 @@ name = "Ayngaran Thavanesan"
 institution = "University of Hertfordshire"
 date = 2026-12-16T15:00:00
 location = "C408"
-title = "TBA"
-abstract = "TBA"
+title = "Kosmic Field Theories: Towards Holographic Duals for Cosmology"
+abstract = """In this talk, I will present a non-perturbative formulation of bulk unitarity in FLRW cosmologies (including de Sitter space), addressing a long-standing question of how bulk unitarity is realised in the non-reflection-positive boundary theories that appear in holographic cosmology.
+I will show how this framework applies to the cosmological wavefunction and how the resulting constraints can also be expressed perturbatively at each loop order. In particular, these constraints determine the exact phase of the wavefunction to all orders, placing powerful restrictions on cosmological correlators and carrying significant implications for quantum gravity.
+Remarkably, our non-perturbative unitarity condition also enables the identification of a new class of large-N gauge theories, which we call Kosmic Field Theories, that may serve as holographic duals for cosmological (time-dependent) string backgrounds.
+This talk is based on arXiv:2408.17406 (with Harry Goodhew and Aron Wall), arXiv:2501.06383, and arXiv:2510.21701 (with Aron Wall). See also the related work arXiv:2511.04511 (with Gonçalo Araújo-Regado and Aron Wall) and upcoming work (with Christopher Stites - applying for PhD positions this application cycle) on Cauchy Slice Holography for de Sitter."""
 
 [e71]
 name = "Yaoqi Zhang"
