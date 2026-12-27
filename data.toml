@@ -1237,3 +1237,12 @@ date = 2027-17-03T15:00:00
 location = "E350"
 title = "TBA"
 abstract = "TBA"
+
+
+[e80]
+name = "Pyry Kuusela"
+institution = "University of Sheffield"
+date = 2027-13-01T15:00:00
+location = "E350"
+title = "TBA"
+abstract = "TBA"
